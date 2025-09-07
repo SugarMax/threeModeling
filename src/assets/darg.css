@@ -1,0 +1,17 @@
+.resize-dragHandle {
+    position: absolute;
+    background: #ccc;
+    transition: opacity 0.3s;
+}
+.resize-dragHandle-top,
+.resize-dragHandle-bottom {
+    width: 100%;
+    height: 4px;
+    cursor: row-resize;
+}
+.resize-dragHandle-left,
+.resize-dragHandle-right {
+    width: 4px;
+    height: 100%;
+    cursor: col-resize;
+}
